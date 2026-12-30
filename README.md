@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/adarshgautam01/">LinkedIn</a>
 </p>
 
-I build models for healthcare and hydrology, and tools that show where a language model found its answer.
+I’m an open source contributor who builds projects around whatever sparks my curiosity.
 
 ## Selected work
 
