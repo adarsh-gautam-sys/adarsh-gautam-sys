@@ -1,0 +1,16 @@
+# Default to private. Opt in only the files used by this profile.
+/*
+!/.gitignore
+!/README.md
+!/.github/
+!/.githooks/
+!/assets/
+/assets/*
+!/assets/portrait.svg
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/profile.yml
+/.githooks/*
+!/.githooks/pre-commit
+!/.githooks/check.py
