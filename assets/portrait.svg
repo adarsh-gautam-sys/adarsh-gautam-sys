@@ -1,9 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="908" viewBox="0 0 840 908" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
   <title>Adarsh Gautam, ASCII portrait</title>
   <style>
+    /* The full portrait is the fallback. Only the cover and cursor move. */
+    #printer { display: none }
     @media (prefers-reduced-motion: no-preference) {
-      #cursor { animation: blink 1s step-end 3 }
+      #cursor { animation: blink 1s step-end infinite }
       @keyframes blink { 50% { opacity: 0 } }
+      @supports (clip-path: inset(0)) {
+        #printer { display: inline; clip-path: inset(19px 4px 94px) }
+        /* 53 rows × 80 ms, followed by two passes' worth of reading time. */
+        #feed { animation: feed 12.72s infinite }
+        @keyframes feed {
+          0% { transform: translateY(0); animation-timing-function: steps(53, end) }
+          33.333333%, 100% { transform: translateY(795px) }
+        }
+        #line { transform-origin: 836px 0; animation: type 80ms linear infinite }
+        @keyframes type { to { transform: scaleX(0) } }
+        #head { animation: sweep 80ms linear infinite }
+        @keyframes sweep { to { transform: translateX(832px) } }
+      }
     }
   </style>
   <rect x="2" y="2" width="836" height="904" rx="36" fill="#0d1117" stroke="#30363d" stroke-width="4"/>
@@ -61,6 +76,13 @@
     <text x="20" y="781" xml:space="preserve" textLength="800" lengthAdjust="spacing">                                              +*++*c-   :`                                          </text>
     <text x="20" y="796" xml:space="preserve" textLength="800" lengthAdjust="spacing">                                               -+*c-                                                </text>
     <text x="20" y="811" xml:space="preserve" textLength="800" lengthAdjust="spacing">                                                 +-                                                 </text>
+  </g>
+  <g id="printer" display="none" fill="#0d1117">
+    <g id="feed">
+      <rect x="4" y="34" width="832" height="795"/>
+      <rect id="line" x="4" y="19" width="832" height="15"/>
+      <rect id="head" x="4" y="19" width="9" height="15" fill="#5eead4"/>
+    </g>
   </g>
   <path d="M2 821H838" stroke="#30363d" stroke-width="3"/>
   <text x="40" y="878" font-size="40" fill="#d5dce4"><tspan fill="#5eead4">~ $</tspan> whoami</text>
