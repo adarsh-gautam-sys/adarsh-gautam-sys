@@ -30,3 +30,10 @@ I implemented particle swarm optimization in Python to tune a hydrological model
 ### [WebQ&A](https://github.com/adarsh-gautam-sys/llm-framework)
 
 Ask a question about a web page and see the passages behind the answer. The system retrieves relevant excerpts from a FAISS index and passes them to a language model.
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adarsh-gautam-sys/adarsh-gautam-sys/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/adarsh-gautam-sys/adarsh-gautam-sys/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating the active days in my GitHub contribution calendar">
+</picture>
